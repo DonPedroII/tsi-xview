@@ -1,0 +1,15 @@
+[package]
+name = "tv-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+chrono.workspace = true
+image.workspace = true
+jpeg-decoder.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tiff.workspace = true
+uuid.workspace = true

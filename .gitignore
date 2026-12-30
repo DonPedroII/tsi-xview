@@ -1,0 +1,53 @@
+# Rust build outputs
+/target/
+/dist/
+Cargo.lock.bak
+
+# Windows / shortcut / packaging artifacts
+*.lnk
+*.exe
+*.pdb
+*.zip
+*.msi
+
+# Local application data, databases & logs
+tsi_xview_data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+*.lck
+*.bak
+
+# Patient / medical image files (never commit clinical data)
+*.dcm
+*.dicom
+*.tig
+*.mnt
+
+# Ghidra project / reverse-engineering files (never commit)
+*.rep/
+*.rep
+*.gpr
+*.ghidra
+*.gzf
+*.gdt
+*.gar
+idata/
+user/
+versioned/
+project.prp
+projectState
+~*.lock
+*.lock~
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

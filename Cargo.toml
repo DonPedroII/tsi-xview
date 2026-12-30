@@ -1,0 +1,26 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/tv-core",
+    "crates/tv-db",
+    "crates/tv-dicom",
+    "crates/tv-acquire",
+    "crates/tv-app",
+]
+
+[workspace.package]
+version = "0.1.2"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+anyhow = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "tiff", "bmp"] }
+jpeg-decoder = "0.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+tiff = "0.11"
+tracing = "0.1"
+uuid = { version = "1.11", features = ["v4", "serde"] }

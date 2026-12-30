@@ -1,0 +1,20 @@
+[package]
+name = "tv-dicom"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+chrono.workspace = true
+dicom-core = "0.8"
+dicom-dictionary-std = "0.8"
+dicom-encoding = "0.8"
+dicom-object = "0.8"
+dicom-pixeldata = "0.8"
+dicom-transfer-syntax-registry = "0.8"
+dicom-ul = "0.8"
+serde.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+tv-core = { path = "../tv-core" }
+uuid.workspace = true

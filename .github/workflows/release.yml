@@ -27,7 +27,7 @@ jobs:
       - name: Compile 32-bit Schick 33 / TWAIN helper
         shell: pwsh
         run: |
-          & "C:\Windows\Microsoft.NET\Framework\v4.0.30319\csc.exe" /nologo /target:exe /platform:x86 /optimize+ /out:target/release/tsi-sensor-helper.exe /r:System.Windows.Forms.dll /r:System.Drawing.dll scripts/tsi-sensor-helper.cs
+          & "C:\Windows\Microsoft.NET\Framework\v4.0.30319\csc.exe" /nologo /target:exe /platform:x86 /optimize+ /out:target\release\tsi-sensor-helper.exe /r:System.Windows.Forms.dll /r:System.Drawing.dll scripts\tsi-sensor-helper.cs
 
       - name: Package Windows installer zip
         shell: pwsh
